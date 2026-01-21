@@ -1,0 +1,13 @@
+{
+  "name": "trade-coordinator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple coordinator for bank/trader jobId sharing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
